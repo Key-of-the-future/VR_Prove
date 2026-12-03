@@ -5285,7 +5285,7 @@ MonoBehaviour:
   disparosPorRafaga: 3
   tiempoEntreBalas: 0.08
   tamanoCargador: 30
-  reservaMaxima: 240
+  reservaMaxima: 180
   tiempoRecarga: 1.5
   restaurarReservaAlAgotarse: 0
   balasPorCaja: 20
@@ -19954,7 +19954,7 @@ MonoBehaviour:
   inputActionAsset: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
   puntaCanon: {fileID: 1358428078}
   alcance: 50
-  danio: 5
+  danio: 4
   fireRate: 0.5
   disparosPorRafaga: 1
   tiempoEntreBalas: 0.08
